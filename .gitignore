@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local data and private uploads
+data/*.sqlite3
+data/*.sqlite
+data/uploads/
+
+# Generated working files
+tmp/
+output/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
